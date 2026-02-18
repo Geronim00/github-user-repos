@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Существующие цвета -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="accent">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Цвета текста -->
+    <color name="primary_text">#DE000000</color>
+    <color name="secondary_text">#8A000000</color>
+
+    <!-- 🌟 Новые цвета для светлой темы -->
+    <color name="light_gray">#E0E0E0</color>
+
+    <!-- Цвета для темной темы (уже добавили) -->
+    <color name="primary_dark_mode">#BB86FC</color>
+    <color name="primary_dark_variant">#3700B3</color>
+    <color name="accent_dark_mode">#03DAC6</color>
+    <color name="accent_dark_variant">#018786</color>
+    <color name="primary_text_dark">#FFFFFF</color>
+    <color name="secondary_text_dark">#B3FFFFFF</color>
+    <color name="dark_surface">#121212</color>
+    <color name="dark_background">#121212</color>
+    <color name="dark_outline">#2C2C2C</color>
+</resources>

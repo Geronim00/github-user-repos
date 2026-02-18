@@ -1,0 +1,26 @@
+<resources>
+    <!-- Common -->
+    <string name="app_name">GitHub User Repos</string>
+    <string name="loading">Loading...</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="no_repositories">No repositories found</string>
+
+    <!-- Auth -->
+    <string name="github_auth">GitHub Authentication</string>
+    <string name="enter_github_token_description">Please enter your GitHub personal access token</string>
+    <string name="github_token">GitHub Token</string>
+    <string name="sign_in">Sign In</string>
+
+    <!-- Repositories List -->
+    <string name="repositories">Repositories</string>
+
+    <!-- Repository Details -->
+    <string name="stars">Stars</string>
+    <string name="forks">Forks</string>
+    <string name="watchers">Watchers</string>
+    <string name="open_in_browser">Open in Browser</string>
+    <string name="readme">README</string>
+    <string name="no_readme">No README found</string>
+    <string name="license">License</string>
+    <string name="chevron_right">Chevron right</string>
+</resources>
